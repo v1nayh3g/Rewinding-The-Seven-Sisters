@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rewinding-seven-sisters"
+version = "1.0.0"
+description = "Rewinding the Pleiades 120 Myr to birth using Gaia DR3, GPU N-body dynamics, and Simulation-Based Inference."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Vinayaka Hegde" }]
+keywords = ["astrophysics", "star-clusters", "pleiades", "gaia-dr3", "n-body", "sbi", "normalizing-flows"]
+dependencies = [
+    "torch>=2.2",
+    "sbi>=0.23",
+    "astropy>=6.0",
+    "astroquery>=0.4.7",
+    "plotly>=5.20",
+    "matplotlib>=3.8",
+    "scipy>=1.11",
+    "numpy>=1.24",
+    "imageio>=2.34",
+    "pillow>=10.0",
+    "requests>=2.28",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "ruff>=0.4"]
+
+[project.urls]
+Homepage = "https://v1nayh3g.github.io/rewinding-seven-sisters/"
+Repository = "https://github.com/v1nayh3g/rewinding-seven-sisters"
+"Interactive Space" = "https://huggingface.co/spaces/v1nayh3g/rewinding-seven-sisters"
+Dataset = "https://huggingface.co/datasets/v1nayh3g/pleiades-nbody-sbi"
+Model = "https://huggingface.co/v1nayh3g/rewinding-seven-sisters-sbi"
+
+[project.scripts]
+seven-sisters = "run:main"
+
+[tool.setuptools]
+packages = ["sim", "data"]
+py-modules = ["eval", "train", "viz", "run"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"

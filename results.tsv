@@ -1,0 +1,4 @@
+run_id	model	n_train	val_nll	cov68_M0	cov68_r0	cov68_Q0	cov90_mean	status	notes
+exp_01	nsf_compact	180	6.4523	0.694	0.694	0.611	0.833	keep	calibrated=False; R2_M0=0.98; R2_r0=0.89
+exp_02	maf_compact	180	5.4993	0.639	0.444	0.528	0.843	keep	calibrated=False; R2_M0=0.99; R2_r0=0.67
+exp_03	nsf_regularized	180	6.3016	0.694	0.611	0.611	0.843	keep	calibrated=True; R2_M0=0.99; R2_r0=0.85

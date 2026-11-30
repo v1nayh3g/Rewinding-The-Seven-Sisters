@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, dataset, or trained SBI model in your research, please cite it as below."
+type: software
+title: "Rewinding the Seven Sisters: GPU N-Body Simulation & Simulation-Based Inference of the Pleiades' Birth Conditions from Gaia DR3"
+version: 1.0.0
+date-released: 2026-11-29
+license: MIT
+repository-code: "https://github.com/v1nayh3g/rewinding-seven-sisters"
+url: "https://v1nayh3g.github.io/rewinding-seven-sisters/"
+keywords:
+  - astrophysics
+  - star-clusters
+  - pleiades
+  - gaia-dr3
+  - n-body-simulation
+  - simulation-based-inference
+  - normalizing-flows
+  - scientific-machine-learning
+  - pytorch-cuda
+authors:
+  - family-names: "Hegde"
+    given-names: "Vinayaka"
+    alias: "v1nayh3g"
+abstract: >-
+  An open-source, GPU-accelerated astrophysical simulation-based inference pipeline
+  that combines live ESA Gaia DR3 astrometry of the Pleiades (M45), batched CUDA
+  N-body star-cluster simulations in a 3-component Milky Way tidal potential (with a
+  pluggable PeTar backend), and calibrated Neural Posterior Estimation (Normalizing
+  Flows) to infer the Pleiades' birth mass, radius, and virial state 120 million
+  years ago.

@@ -1,0 +1,11 @@
+torch>=2.2
+sbi>=0.23
+astropy>=6.0
+astroquery>=0.4.7
+plotly>=5.20
+matplotlib>=3.8
+scipy>=1.11
+numpy>=1.24
+imageio>=2.34
+pillow>=10.0
+pytest>=7.0

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# Training / TensorBoard scratch logs
+sbi-logs/
+runs/
+*.tfevents*
+
+# Large intermediate trajectory snapshot (hosted on Hugging Face / regenerated via `python run.py infer`)
+outputs/results/best_fit_twin_history.npz
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

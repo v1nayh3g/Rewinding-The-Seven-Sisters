@@ -1,0 +1,43 @@
+{
+  "title": "Rewinding the Seven Sisters: GPU N-Body Simulation & Simulation-Based Inference of the Pleiades' Birth Conditions from Gaia DR3",
+  "upload_type": "software",
+  "description": "Open-source GPU N-body star-cluster simulator (PyTorch CUDA with pluggable PeTar adapter), live ESA Gaia DR3 Pleiades pipeline, and calibrated Neural Posterior Estimation (Normalizing Flows) inferring the birth mass, radius, and virial state of the Pleiades 120 Myr ago.",
+  "creators": [
+    {
+      "name": "Hegde, Vinayaka"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "astrophysics",
+    "open star clusters",
+    "Pleiades",
+    "Gaia DR3",
+    "N-body simulation",
+    "simulation-based inference",
+    "normalizing flows",
+    "scientific machine learning"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/v1nayh3g/rewinding-seven-sisters",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/v1nayh3g/pleiades-nbody-sbi",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/v1nayh3g/rewinding-seven-sisters-sbi",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/spaces/v1nayh3g/rewinding-seven-sisters",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

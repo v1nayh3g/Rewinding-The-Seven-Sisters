@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rewinding the Seven Sisters — Inferring the Pleiades at Birth</title>
+  <style>
+    :root {
+      --bg: #060913;
+      --panel: #0c1324;
+      --border: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --gold: #fbbf24;
+      --coral: #fb7185;
+      --mint: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(ellipse at 50% 0%, #101b38 0%, var(--bg) 55%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+    /* Hero */
+    header { padding: 72px 0 42px; text-align: center; }
+    .kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(2.1rem, 4.8vw, 3.4rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      margin-bottom: 18px;
+      background: linear-gradient(120deg, #ffffff 10%, #93c5fd 60%, #fbbf24 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .subtitle {
+      max-width: 720px;
+      margin: 0 auto 28px;
+      font-size: 1.12rem;
+      color: var(--muted);
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid var(--border);
+      background: var(--panel);
+      color: var(--text);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); border-color: var(--accent); text-decoration: none; }
+    .btn.primary {
+      background: linear-gradient(135deg, #0284c7, #2563eb);
+      border-color: transparent;
+      color: #fff;
+    }
+
+    /* Metric strip */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 54px;
+    }
+    .stat-card {
+      background: rgba(12, 19, 36, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      text-align: left;
+    }
+    .stat-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+    .stat-value { font-size: 1.65rem; font-weight: 700; margin: 4px 0; color: var(--gold); }
+    .stat-note { font-size: 0.84rem; color: var(--muted); }
+
+    /* Story sections */
+    section { margin: 64px 0; }
+    h2 {
+      font-size: 1.65rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+    }
+    .lead { color: var(--muted); max-width: 780px; margin-bottom: 22px; font-size: 1.02rem; }
+    .media-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .media-card img { display: block; width: 100%; height: auto; }
+    .media-caption {
+      padding: 14px 20px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    .frame-wrap {
+      width: 100%;
+      height: 740px;
+      border: none;
+      display: block;
+      background: var(--bg);
+    }
+
+    /* Callout */
+    .callout {
+      margin-top: 24px;
+      padding: 20px 24px;
+      border-radius: 14px;
+      background: rgba(251, 113, 133, 0.08);
+      border: 1px solid rgba(251, 113, 133, 0.35);
+    }
+    .callout strong { color: var(--coral); }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0 56px;
+      margin-top: 72px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="kicker">Gaia DR3 &bull; GPU N-Body Dynamics &bull; Simulation-Based Inference</div>
+      <h1>Rewinding the Seven Sisters</h1>
+      <p class="subtitle">
+        Walk outside on a clear night and you can see the <strong>Pleiades</strong> with your naked eyes.
+        We only ever get one snapshot of them <em>today</em>. This open-source project uses real ESA Gaia DR3
+        stars, GPU star-cluster simulations in the Milky Way, and Normalizing Flows to rewind the clock
+        <strong>120 million years</strong> and reconstruct how the Pleiades was born.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="#flythrough">Explore in 3D</a>
+        <a class="btn" href="https://github.com/v1nayh3g/rewinding-seven-sisters" target="_blank" rel="noopener">GitHub Code</a>
+        <a class="btn" href="https://huggingface.co/datasets/v1nayh3g/pleiades-nbody-sbi" target="_blank" rel="noopener">HF Dataset</a>
+        <a class="btn" href="https://huggingface.co/v1nayh3g/rewinding-seven-sisters-sbi" target="_blank" rel="noopener">HF Trained Flow</a>
+      </div>
+
+      <div class="stats">
+        <div class="stat-card">
+          <div class="stat-label">Real Stars Observed</div>
+          <div class="stat-value" style="color: var(--accent);">1,370</div>
+          <div class="stat-note">Live Gaia DR3 Pleiades members &amp; tidal corona</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Inferred Birth Mass</div>
+          <div class="stat-value">1,003 M&#9737;</div>
+          <div class="stat-note">68% CI: [929, 1,076] M&#9737; (~2&times; today's visible core)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Inferred Birth Radius</div>
+          <div class="stat-value">2.64 pc</div>
+          <div class="stat-note">68% CI: [1.80, 3.63] pc (expanded to 3.96 pc today)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Blind Recovery Accuracy</div>
+          <div class="stat-value" style="color: var(--mint);">R&sup2; = 0.99</div>
+          <div class="stat-note">Calibrated Normalizing Flow on 36 held-out clusters</div>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Watch 120 Million Years Unfold</h2>
+      <p class="lead">
+        Starting from our inferred birth cluster 120 million years ago on the Pleiades' real orbit around
+        the Milky Way, massive blue stars burn out and shed mass while Galactic tides gently pull stars
+        into faint tidal tails&mdash;converging right onto today's real Gaia DR3 cluster.
+      </p>
+      <div class="media-card">
+        <img src="assets/pleiades_rewind_evolution.gif" alt="120 Myr Pleiades simulation evolving toward real Gaia DR3 stars" />
+        <div class="media-caption">
+          Left: GPU N-body evolution of our inferred Pleiades twin (colored by physical blackbody surface temperature).
+          Right: Real Pleiades observed by ESA Gaia DR3 today.
+        </div>
+      </div>
+    </section>
+
+    <section id="flythrough">
+      <h2>2. Fly Through the Seven Sisters in 3D</h2>
+      <p class="lead">
+        Drag to rotate, scroll to zoom, and hover over individual stars to inspect their mass, surface
+        temperature, and distance from the cluster core. Left is the real sky; right is our best-fit rewound twin.
+      </p>
+      <div class="media-card">
+        <iframe class="frame-wrap" src="assets/pleiades_3d_flythrough.html" title="Interactive 3D Pleiades Fly-Through"></iframe>
+        <div class="media-caption">
+          Tip: Open the <a href="assets/pleiades_3d_flythrough.html" target="_blank" rel="noopener">full-screen 3D WebGL viewer</a> for maximum immersion.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. The Real Sky First (Live Gaia DR3)</h2>
+      <p class="lead">
+        Before running a single simulation, we pulled real 3D positions, proper motions, and brightnesses
+        from Gaia DR3. Even the subtle parallel binary sequence above the main sequence and a faint
+        white dwarf show up cleanly in the Hertzsprung&ndash;Russell diagram.
+      </p>
+      <div class="media-card">
+        <img src="assets/gaia_pleiades_portrait.png" alt="Real Gaia DR3 Pleiades spatial map and Hertzsprung-Russell diagram" />
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Earning Trust Before Touching Real Stars</h2>
+      <p class="lead">
+        Scientific ML is only useful when its error bars are honest. We tested three candidate Normalizing Flows
+        blind on 36 held-out simulated clusters using a locked calibration harness. Our gate rejected an
+        overconfident model and selected a calibrated Neural Spline Flow whose posterior ranks hug the ideal diagonal.
+      </p>
+      <div class="media-card">
+        <img src="assets/sbi_calibration.png" alt="Blind recovery and Simulation-Based Calibration diagnostic" />
+      </div>
+    </section>
+
+    <section>
+      <h2>5. How the Pleiades Was Born &mdash; and an Honest Science Catch</h2>
+      <p class="lead">
+        Feeding today's 5 Pleiades observables into the calibrated Normalizing Flow reveals a razor-sharp
+        birth mass around <strong>1,003 M&#9737;</strong> and a curved physical ridge trading a slightly more
+        compact, hotter birth against a wider, calmer one.
+      </p>
+      <div class="media-card">
+        <img src="assets/pleiades_birth_posterior.png" alt="Inferred Pleiades birth posterior and 24-cluster Posterior Predictive Check" />
+      </div>
+      <div class="callout">
+        <strong>What the reality check caught:</strong> Re-simulating 24 clusters from our posterior reproduces
+        Gaia's core mass, half-mass radius, radial concentration, and tidal-tail fraction&mdash;but real Gaia stars
+        show a slightly higher 1D velocity spread (<strong>0.51 km/s</strong> vs. <strong>0.36 km/s</strong>).
+        That gap is a famous real-sky signature of <strong>unresolved binary stars</strong> wobbling around each
+        other, pointing straight to the next physics upgrade (primordial binaries via the pluggable PeTar backend).
+      </div>
+    </section>
+
+    <footer>
+      Built by <strong>Vinayaka Hegde</strong> &bull; MIT License &bull;
+      <a href="https://github.com/v1nayh3g/rewinding-seven-sisters" target="_blank" rel="noopener">GitHub</a> &bull;
+      <a href="https://huggingface.co/datasets/v1nayh3g/pleiades-nbody-sbi" target="_blank" rel="noopener">Hugging Face Dataset</a> &bull;
+      <a href="https://huggingface.co/v1nayh3g/rewinding-seven-sisters-sbi" target="_blank" rel="noopener">Hugging Face Model</a>
+    </footer>
+  </div>
+</body>
+</html>
