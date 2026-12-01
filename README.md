@@ -4,9 +4,9 @@
 
 **Can an AI rewind the clock 120 million years on a star cluster you can see with your naked eye tonight?**
 
-[![CI](https://github.com/v1nayh3g/rewinding-seven-sisters/actions/workflows/ci.yml/badge.svg)](https://github.com/v1nayh3g/rewinding-seven-sisters/actions/workflows/ci.yml)
+[![CI](https://github.com/v1nayh3g/Rewinding-The-Seven-Sisters/actions/workflows/ci.yml/badge.svg)](https://github.com/v1nayh3g/Rewinding-The-Seven-Sisters/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-38bdf8.svg)](LICENSE)
-[![Live 3D Showcase](https://img.shields.io/badge/Live%203D%20Showcase-GitHub%20Pages-fbbf24)](https://v1nayh3g.github.io/rewinding-seven-sisters/)
+[![Live 3D Showcase](https://img.shields.io/badge/Live%203D%20Showcase-GitHub%20Pages-fbbf24)](https://v1nayh3g.github.io/Rewinding-The-Seven-Sisters/)
 [![HF Space](https://img.shields.io/badge/🤗%20Space-Interactive%203D-blue)](https://huggingface.co/spaces/v1nayh3g/rewinding-seven-sisters)
 [![HF Dataset](https://img.shields.io/badge/🤗%20Dataset-pleiades--nbody--sbi-green)](https://huggingface.co/datasets/v1nayh3g/pleiades-nbody-sbi)
 [![HF Model](https://img.shields.io/badge/🤗%20Model-SBI%20Normalizing%20Flow-purple)](https://huggingface.co/v1nayh3g/rewinding-seven-sisters-sbi)
@@ -27,7 +27,7 @@ Walk outside on a clear winter night and look up at the **Pleiades (M45, the Sev
 
 This repository combines **live ESA Gaia DR3 telescope observations**, a **batched GPU N-body star-cluster engine** (with a pluggable `PeTar` backend), and **Simulation-Based Inference (Normalizing Flows)** to work backward and infer what the Pleiades looked like at birth 120 million years ago.
 
-- **Try the interactive 3D fly-through right in your browser:** [Live Web Showcase](https://v1nayh3g.github.io/rewinding-seven-sisters/) or [Hugging Face Space](https://huggingface.co/spaces/v1nayh3g/rewinding-seven-sisters)
+- **Try the interactive 3D fly-through right in your browser:** [Live Web Showcase](https://v1nayh3g.github.io/Rewinding-The-Seven-Sisters/) or [Hugging Face Space](https://huggingface.co/spaces/v1nayh3g/rewinding-seven-sisters)
 - **Download the simulation suite + Gaia catalog:** [`v1nayh3g/pleiades-nbody-sbi`](https://huggingface.co/datasets/v1nayh3g/pleiades-nbody-sbi)
 - **Download the calibrated Normalizing Flow:** [`v1nayh3g/rewinding-seven-sisters-sbi`](https://huggingface.co/v1nayh3g/rewinding-seven-sisters-sbi)
 
@@ -108,7 +108,7 @@ rewinding-seven-sisters/
 ## Quickstart
 
 ```bash
-git clone https://github.com/v1nayh3g/rewinding-seven-sisters.git
+git clone https://github.com/v1nayh3g/Rewinding-The-Seven-Sisters.git
 cd rewinding-seven-sisters
 pip install -e ".[dev]"
 
@@ -138,6 +138,6 @@ If you use this code, dataset, or trained Normalizing Flow, click **"Cite this r
   title   = {Rewinding the Seven Sisters: GPU N-Body Simulation and Simulation-Based Inference of the Pleiades' Birth Conditions from Gaia DR3},
   year    = {2026},
   version = {1.0.0},
-  url     = {https://github.com/v1nayh3g/rewinding-seven-sisters}
+  url     = {https://github.com/v1nayh3g/Rewinding-The-Seven-Sisters}
 }
 ```
